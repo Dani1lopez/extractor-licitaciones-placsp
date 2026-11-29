@@ -1,0 +1,19 @@
+# Entorno y cachés
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Datos descargados y generados
+data/
+pliegos/
+candidatas.json
+descargas.json
+
+# Conversaciones exportadas, PDFs y textos
+*.jsonl
+*local-command*
+*conversacion*
+*.pdf
+*.txt
+!requirements.txt
